@@ -6,7 +6,7 @@ I'm a programmer passionate about learning and building new things. Since I star
 I especially enjoy making games—usually in Unity—because I love FPS games!
 
 - ✉️ **Contact:** [bisherk.almasri@gmail.com](mailto:bisherk.almasri@gmail.com)  
-- 🚀 **Current Project:** [Helium](http://github.com/bisher-masri/helium)  
+- 🚀 **Current Project:** [Helium](http://github.com/bisher-almasri/helium)  
 - 🧠 **Learning:** Opengl
 - 🤝 **Open to Collaborate On:** Anything!
 - [**Old Account**](https://github.com/bisher-al-masri)
